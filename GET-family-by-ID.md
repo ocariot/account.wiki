@@ -1,0 +1,50 @@
+### Description
+
+Returns a unique family by id. Admin User can list information of any Family user. Families users can list only their own information (guaranteed by API Gateway).
+
+### Parameters
+
+```
+family_id: string (A 24-byte hex ID)
+```
+
+### URL
+
+> GET https://localhost:3001/v1/families/{family_id}
+
+### Curl example
+
+> curl -X GET "https://localhost:3001/v1/families/5a62be07de34500146d9c544" -H "accept: application/json" -H "Authorization: Bearer YOUR_ACCESS_TOKEN"
+
+### Response body
+
+- `200` Successful requisition.
+    ```json
+    {
+      "id": "5a62be07de34500146d9c544",
+      "username": "family01",
+      "children": [
+        {
+          "id": "5db05279fcfefe5c3de20497",
+          "username": "BR9999",
+          "gender": "male",
+          "age": 11,
+          "institution_id": "5a62be07de34500146d9c624"
+        }
+      ],
+      "institution_id": "5a62be07de34500146d9c624"
+    }
+    ```
+    
+- `400` Validation errors
+    - [Invalid family_id](https://github.com/ocariot/account/wiki/Validation-errors#invalid-id)
+
+- `401` [Authentication Error](https://github.com/ocariot/account/wiki/Authentication-error)
+
+- `403` [Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
+
+- `404` [Not Found Error](https://github.com/ocariot/account/wiki/Not-Found-Error)
+
+- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
+    
+- `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error) 

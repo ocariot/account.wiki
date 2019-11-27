@@ -1,0 +1,80 @@
+### Description
+
+Register a new educator. Only Admin user can do this.
+
+### URL
+
+> POST https://localhost:3001/v1/educators
+
+### Request body
+
+```json
+{
+  "username": "educator01",
+  "password": "mys3cr3tp4ss",
+  "institution_id": "5a62be07de34500146d9c624"
+}
+```
+
+### Curl example
+
+> curl -X POST "https://localhost:3001/v1/educators" -H "accept: application/json" -H "Authorization: Bearer YOUR_ACCESS_TOKEN" -H "Content-Type: application/json" -d "{\"username\":\"educator01\",\"password\":\"mys3cr3tp4ss\",\"institution_id\":\"5a62be07de34500146d9c624\"}"
+
+### Response body
+
+- `201` Educator saved sucessfully.
+    ```json
+    {
+      "id": "5db2ef6bbec1431c51ae15f8",
+      "username": "educator01",
+      "institution_id": "5a62be07de34500146d9c624",
+      "children_groups": []
+    }
+    ```
+
+- `400` Validation errors
+    - [Invalid JSON format](https://github.com/ocariot/account/wiki/Validation-errors#invalid-json-format)
+    
+    - [Invalid institution id](https://github.com/ocariot/account/wiki/Validation-errors#invalid-id)
+        
+    - [Unregistered institution](https://github.com/ocariot/account/wiki/Validation-errors#unregistered-institution)
+        
+    - [Missing fields](https://github.com/ocariot/account/wiki/Validation-errors#missing-fields)
+        - Example
+        ```json
+        {
+          "code": 400,
+          "message": "Required fields were not provided...",
+          "description": "username, password, institution are required!"
+        }
+        ```
+        
+    - [Empty string](https://github.com/ocariot/account/wiki/Validation-errors#empty-string)
+        - Example
+        ```json
+        {
+          "code": 400,
+          "message": "One or more request fields are invalid...",
+          "description": "Username must have at least one character!"
+        }
+        ```
+        
+    - [Invalid string](https://github.com/ocariot/account/wiki/Validation-errors#invalid-string)
+        - Example
+        ```json
+        {
+          "code": 400,
+          "message": "One or more request fields are invalid...",
+          "description": "username must be a string!"
+        }
+        ```
+
+- `401` [Authentication Error](https://github.com/ocariot/account/wiki/Authentication-error)
+
+- `403` [Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
+
+- `409` [Conflict Error](https://github.com/ocariot/account/wiki/Conflict-Error)
+
+- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
+    
+- `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error)
