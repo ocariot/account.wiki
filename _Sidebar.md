@@ -94,14 +94,8 @@
 * [ID(s) with invalid format in children](https://github.com/ocariot/account/wiki/Validation-errors#ids-with-invalid-format-in-children)
 * [Attempting to update password on wrong route](https://github.com/ocariot/account/wiki/Validation-errors#attempting-to-update-password-on-wrong-route)
 
-#### [401 Authentication Error](https://github.com/ocariot/account/wiki/Authentication-error)
-
-#### [403 Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
-
 #### [404 Not Found Error](https://github.com/ocariot/account/wiki/Not-Found-Error)
 
 #### [409 Conflict Error](https://github.com/ocariot/account/wiki/Conflict-Error)
-
-#### [429 Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
 
 #### [500 Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error)
