@@ -82,9 +82,5 @@ Example of values that can make up the payload:
               "description": "username must be a string!"
             }
             ```
-
-- `401` [Authentication Error](https://github.com/ocariot/account/wiki/Authentication-error)
-
-- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
     
 - `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error)
