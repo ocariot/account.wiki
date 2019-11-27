@@ -2,7 +2,7 @@
 
 Register a new children group, and associated it with an Educator. Only Educator user can create groups of children and for himself (guaranteed by the API Gateway).
 
-#### Parameters
+### Parameters
 
 ```
 educator_id: string (A 24-byte hex ID)

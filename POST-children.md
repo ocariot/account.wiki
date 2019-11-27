@@ -6,7 +6,7 @@ Register a new children. Only Admin user can do this.
 
 > POST https://localhost:3001/v1/children
 
-#### Request body
+### Request body
 
 ```json
 {
@@ -22,7 +22,7 @@ Register a new children. Only Admin user can do this.
 
 > curl -X POST "https://localhost:3001/v1/children" -H "accept: application/json" -H "Authorization: Bearer YOUR_ACCESS_TOKEN" -H "Content-Type: application/json" -d "{\"username\":\"BR9999\",\"password\":\"mys3cr3tp4ss\",\"institution_id\":\"5a62be07de34500146d9c624\",\"gender\":\"male\",\"age\":11}"
 
-#### Response body
+### Response body
 
 - `201` Child saved sucessfully.
     ```json

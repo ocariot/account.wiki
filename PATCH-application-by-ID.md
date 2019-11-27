@@ -26,7 +26,7 @@ application_id: string (A 24-byte hex ID)
 
 > curl -X PATCH "https://localhost:3001/v1/applications/5a62be07de34500146d9c544" -H "accept: application/json" -H "Authorization: Bearer YOUR_ACCESS_TOKEN" -H "Content-Type: application/json" -d "{\"username\":\"new_app_username\"}"
 
-#### Response body
+### Response body
 
 - `200` Updated application data.
     ```json
