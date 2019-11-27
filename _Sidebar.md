@@ -92,6 +92,7 @@
 * [Invalid children items](https://github.com/ocariot/account/wiki/Validation-errors#invalid-children-items)
 * [Empty ID(s) in children attribute](https://github.com/ocariot/account/wiki/Validation-errors#empty-ids-in-children-attribute)
 * [ID(s) with invalid format in children](https://github.com/ocariot/account/wiki/Validation-errors#ids-with-invalid-format-in-children)
+* [Attempting to update password on wrong route](https://github.com/ocariot/account/wiki/Validation-errors#attempting-to-update-password-on-wrong-route)
 
 #### [401 Authentication Error](https://github.com/ocariot/account/wiki/Authentication-error)
 
