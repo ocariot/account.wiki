@@ -35,11 +35,5 @@ sort: array[string] Contains the names of the attributes, separated by commas, t
       }
     ]
     ```
-
-- `401` [Authentication Error](https://github.com/ocariot/account/wiki/Authentication-error)
-
-- `403` [Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
-
-- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
     
 - `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error) 
