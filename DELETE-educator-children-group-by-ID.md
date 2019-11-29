@@ -1,6 +1,18 @@
 ### Description
 
-Delete a children group data associated with an Educator. Only Educator users can remove their own group of children (guaranteed by the API Gateway).
+Delete a children group data associated with an Educator. 
+
+Permissions:
+
+* **Only Educator users can remove their own group of children.**
+
+### Scope
+
+> childrengroups:delete
+
+### URL
+
+> DELETE https://localhost:3001/v1/educators/{educator_id}/children/groups/{group_id}
 
 ### Parameters
 
@@ -8,10 +20,6 @@ Delete a children group data associated with an Educator. Only Educator users ca
 educator_id: string (A 24-byte hex ID)
 group_id: string (A 24-byte hex ID)
 ```
-
-### URL
-
-> DELETE https://localhost:3001/v1/educators/{educator_id}/children/groups/{group_id}
 
 ### Curl example
 
@@ -24,5 +32,11 @@ group_id: string (A 24-byte hex ID)
 - `400` Validation errors
     - [Invalid educator id](https://github.com/ocariot/account/wiki/Validation-errors#invalid-id)
     - [Invalid children group id](https://github.com/ocariot/account/wiki/Validation-errors#invalid-id)
+
+- `401` [Unauthorized Error](https://github.com/ocariot/account/wiki/Unauthorized-Error)
+
+- `403` [Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
+
+- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
     
 - `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error) 

@@ -1,26 +1,28 @@
 ### Description
 
-Returns list with all groups of children associated with a Health Professional. The query supports Paging and Sorting. Only Health Professional users can list their own groups of children (guaranteed by the API Gateway).
+Returns list with all groups of children associated with a Health Professional. 
 
-### Parameters
+Permissions:
 
-```
-healthprofessional_id: string (A 24-byte hex ID)
+* **Only Health Professional users can list their own groups of children.**
 
-page: integer The page number.
+### Scope
 
-limit: integer The number of items to return.
-
-sort: array[string] Contains the names of the attributes, separated by commas, that will be used to sort the result of the query. For ascending sort, use the '+' character before the attribute name. For descending sort, use the '-' character before the attribute name. By default, the order is ascending, so the '+' symbol is optional, just enter the attribute.
-```
+> childrengroups:read
 
 ### URL
 
 > GET https://localhost:3001/v1/healthprofessionals/{healthprofessional_id}/children/groups
 
+### Parameters
+
+```
+healthprofessional_id: string (A 24-byte hex ID)
+```
+
 ### Curl example
 
-> curl -X GET "https://localhost:3001/v1/healthprofessionals/5a62be07de34500146d9c544/children/groups?page=1&limit=20" -H "accept: application/json" -H "Authorization: Bearer YOUR_ACCESS_TOKEN"
+> curl -X GET "https://localhost:3001/v1/healthprofessionals/5a62be07de34500146d9c544/children/groups" -H "accept: application/json" -H "Authorization: Bearer YOUR_ACCESS_TOKEN"
 
 ### Response body
 
@@ -54,6 +56,36 @@ sort: array[string] Contains the names of the attributes, separated by commas, t
 - `400` Validation errors
     - [Invalid health professional id](https://github.com/ocariot/account/wiki/Validation-errors#invalid-id)
 
-- `404` [Not Found Error](https://github.com/ocariot/account/wiki/Not-Found-Error)
+- `401` [Unauthorized Error](https://github.com/ocariot/account/wiki/Unauthorized-Error)
+
+- `403` [Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
+
+- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
     
 - `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error) 
+
+### Query Strings (Optional)
+
+Query strings are used as follows: there must be a question mark following the URL and providing the parameters for the desired operations. There are four possible operations: filtering, paging, limiting, and sorting.
+
+* Filtering
+
+   > https://localhost:3001/v1/healthprofessionals/5a62be07de34500146d9c544/children/groups?name=*BR*
+
+* Pagination
+
+   > https://localhost:3001/v1/healthprofessionals/5a62be07de34500146d9c544/children/groups?page=1
+
+* Limitation
+
+   > https://localhost:3001/v1/healthprofessionals/5a62be07de34500146d9c544/children/groups?limit=10
+
+* Sorting
+
+   > https://localhost:3001/v1/healthprofessionals/5a62be07de34500146d9c544/children/groups?sort=name
+
+All parameters can also be used together concatenated by the `&` character as follows:
+
+> https://localhost:3001/v1/healthprofessionals/5a62be07de34500146d9c544/children/groups?name=*BR*&sort=name&page=1&limit=10
+
+For more details about using Query Strings click [here](https://github.com/ocariot/account/wiki/Query-strings).

@@ -1,6 +1,14 @@
 ### Description
 
-Register a new health professional. Only Admin user can do this.
+Register a new health professional. 
+
+Permissions:
+
+* Only Admin user can do this.
+
+### Scope
+
+> healthprofessionals:create
 
 ### URL
 
@@ -69,6 +77,12 @@ Register a new health professional. Only Admin user can do this.
         }
         ```
 
+- `401` [Unauthorized Error](https://github.com/ocariot/account/wiki/Unauthorized-Error)
+
+- `403` [Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
+
 - `409` [Conflict Error](https://github.com/ocariot/account/wiki/Conflict-Error)
     
+- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
+
 - `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error)

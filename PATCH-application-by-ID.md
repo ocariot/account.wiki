@@ -1,16 +1,24 @@
 ### Description
 
-Updates an application data. Only Admin user can do this.
+Updates an application data. 
+
+Permissions:
+
+* Only Admin user can do this.
+
+### Scope
+
+> applications:update
+
+### URL
+
+> PATCH https://localhost:3001/v1/applications/{application_id}
 
 ### Parameters
 
 ```
 application_id: string (A 24-byte hex ID)
 ```
-
-### URL
-
-> PATCH https://localhost:3001/v1/applications/{application_id}
 
 ### Request body
 
@@ -69,8 +77,14 @@ application_id: string (A 24-byte hex ID)
 
     - [There is an attempt to update the password](https://github.com/ocariot/account/wiki/Validation-errors#attempting-to-update-password-on-wrong-route)
 
+- `401` [Unauthorized Error](https://github.com/ocariot/account/wiki/Unauthorized-Error)
+
+- `403` [Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
+
 - `404` [Not Found Error](https://github.com/ocariot/account/wiki/Not-Found-Error)
 
 - `409` [Conflict Error](https://github.com/ocariot/account/wiki/Conflict-Error)
+
+- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
     
 - `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error)

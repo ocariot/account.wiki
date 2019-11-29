@@ -1,16 +1,26 @@
 ### Description
 
-Returns a unique family by id. Admin User can list information of any Family user. Families users can list only their own information (guaranteed by API Gateway).
+Returns a unique family by id. 
+
+Permissions:
+
+* Admin User can list information of any Family user. 
+
+* **Families users can list only their own information.**
+
+### Scope
+
+> families:read
+
+### URL
+
+> GET https://localhost:3001/v1/families/{family_id}
 
 ### Parameters
 
 ```
 family_id: string (A 24-byte hex ID)
 ```
-
-### URL
-
-> GET https://localhost:3001/v1/families/{family_id}
 
 ### Curl example
 
@@ -39,6 +49,12 @@ family_id: string (A 24-byte hex ID)
 - `400` Validation errors
     - [Invalid family_id](https://github.com/ocariot/account/wiki/Validation-errors#invalid-id)
 
+- `401` [Unauthorized Error](https://github.com/ocariot/account/wiki/Unauthorized-Error)
+
+- `403` [Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
+
 - `404` [Not Found Error](https://github.com/ocariot/account/wiki/Not-Found-Error)
+
+- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
     
 - `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error) 

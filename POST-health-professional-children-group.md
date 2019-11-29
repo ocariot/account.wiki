@@ -1,16 +1,24 @@
 ### Description
 
-Register a new children group, and associated it with a Health Professional. Only Health Professional user can create groups of children and for himself (guaranteed by the API Gateway).
+Register a new children group, and associated it with a Health Professional. 
+
+Permissions:
+
+* **Only Health Professional user can create groups of children and for himself.**
+
+### Scope
+
+> childrengroups:create
+
+### URL
+
+> POST https://localhost:3001/v1/healthprofessionals/{healthprofessional_id}/children/groups
 
 ### Parameters
 
 ```
 healthprofessional_id: string (A 24-byte hex ID)
 ```
-
-### URL
-
-> POST https://localhost:3001/v1/healthprofessionals/{healthprofessional_id}/children/groups
 
 ### Request body
 ```json
@@ -115,8 +123,12 @@ healthprofessional_id: string (A 24-byte hex ID)
         }
         ```
 
-- `404` [Not Found Error](https://github.com/ocariot/account/wiki/Not-Found-Error)
+- `401` [Unauthorized Error](https://github.com/ocariot/account/wiki/Unauthorized-Error)
+
+- `403` [Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
 
 - `409` [Conflict Error](https://github.com/ocariot/account/wiki/Conflict-Error)
     
+- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
+
 - `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error)

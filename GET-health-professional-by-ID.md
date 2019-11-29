@@ -1,16 +1,26 @@
 ### Description
 
-Returns a unique health professional by id. Admin User can list information from any Health Professional. Health Professional users can list only their own information (guaranteed by API Gateway).
+Returns a unique health professional by id. 
+
+Permissions:
+
+* Admin User can list information from any Health Professional.
+
+* **Health Professional users can list only their own information.**
+
+### Scope
+
+> healthprofessionals:read
+
+### URL
+
+> GET https://localhost:3001/v1/healthprofessionals/{healthprofessional_id}
 
 ### Parameters
 
 ```
 healthprofessional_id: string (A 24-byte hex ID)
 ```
-
-### URL
-
-> GET https://localhost:3001/v1/healthprofessionals/{healthprofessional_id}
 
 ### Curl example
 
@@ -46,6 +56,12 @@ healthprofessional_id: string (A 24-byte hex ID)
 - `400` Validation errors
     - [Invalid healthprofessional_id](https://github.com/ocariot/account/wiki/Validation-errors#invalid-id)
 
+- `401` [Unauthorized Error](https://github.com/ocariot/account/wiki/Unauthorized-Error)
+
+- `403` [Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
+
 - `404` [Not Found Error](https://github.com/ocariot/account/wiki/Not-Found-Error)
+
+- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
     
 - `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error) 

@@ -1,6 +1,18 @@
 ### Description
 
-Disassociate a child from a family by id. Only Admin user can do this.
+Disassociate a child from a family by id. 
+
+Permissions:
+
+* Only Admin user can do this.
+
+### Scope
+
+> families:delete
+
+### URL
+
+> DELETE https://localhost:3001/v1/families/{family_id}/children/{child_id}
 
 ### Parameters
 
@@ -8,10 +20,6 @@ Disassociate a child from a family by id. Only Admin user can do this.
 family_id: string (A 24-byte hex ID)
 child_id: string (A 24-byte hex ID)
 ```
-
-### URL
-
-> DELETE https://localhost:3001/v1/families/{family_id}/children/{child_id}
 
 ### Curl example
 
@@ -25,6 +33,12 @@ child_id: string (A 24-byte hex ID)
     - [Invalid family_id](https://github.com/ocariot/account/wiki/Validation-errors#invalid-id)
     - [Invalid child_id](https://github.com/ocariot/account/wiki/Validation-errors#invalid-id)
 
+- `401` [Unauthorized Error](https://github.com/ocariot/account/wiki/Unauthorized-Error)
+
+- `403` [Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
+
 - `404` [Not Found Error](https://github.com/ocariot/account/wiki/Not-Found-Error)
+
+- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
     
 - `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error) 

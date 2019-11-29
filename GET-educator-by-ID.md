@@ -1,16 +1,26 @@
 ### Description
 
-Returns a unique educator by id. Admin user can list information of any Educator. Educators users can list only their own information (guaranteed by API Gateway).
+Returns a unique educator by id. 
+
+Permissions:
+
+* Admin user can list information of any Educator. 
+
+* **Educators users can list only their own information.**
+
+### Scope
+
+> educators:read
+
+### URL
+
+> GET https://localhost:3001/v1/educators/{educator_id}
 
 ### Parameters
 
 ```
 educator_id: string (A 24-byte hex ID)
 ```
-
-### URL
-
-> GET https://localhost:3001/v1/educators/{educator_id}
 
 ### Curl example
 
@@ -46,6 +56,12 @@ educator_id: string (A 24-byte hex ID)
 - `400` Validation errors
     - [Invalid educator_id](https://github.com/ocariot/account/wiki/Validation-errors#invalid-id)
 
+- `401` [Unauthorized Error](https://github.com/ocariot/account/wiki/Unauthorized-Error)
+
+- `403` [Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
+
 - `404` [Not Found Error](https://github.com/ocariot/account/wiki/Not-Found-Error)
+
+- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
     
 - `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error) 

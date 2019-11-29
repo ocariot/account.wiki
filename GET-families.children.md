@@ -1,26 +1,30 @@
 ### Description
 
-Returns a list with children associated with a family. The query supports Paging and Sorting. Admin user can list information of any Child user. Family user can list only their own children (guaranteed by API Gateway).
+Returns a list with children associated with a family. 
 
-### Parameters
+Permissions:
 
-```
-family_id: string (A 24-byte hex ID)
+* Admin user can list information of any Child user. 
 
-page: integer The page number.
+* **Family user can list only their own children.**
 
-limit: integer The number of items to return.
+### Scope
 
-sort: array[string] Contains the names of the attributes, separated by commas, that will be used to sort the result of the query. For ascending sort, use the '+' character before the attribute name. For descending sort, use the '-' character before the attribute name. By default, the order is ascending, so the '+' symbol is optional, just enter the attribute.
-```
+> families:read
 
 ### URL
 
 > GET https://localhost:3001/v1/families/{family_id}/children
 
+### Parameters
+
+```
+family_id: string (A 24-byte hex ID)
+```
+
 ### Curl example
 
-> curl -X GET "https://localhost:3001/v1/families/5a62be07de34500146d9c544/children?page=1&limit=20" -H "accept: application/json" -H "Authorization: Bearer YOUR_ACCESS_TOKEN"
+> curl -X GET "https://localhost:3001/v1/families/5a62be07de34500146d9c544/children" -H "accept: application/json" -H "Authorization: Bearer YOUR_ACCESS_TOKEN"
 
 ### Response body
 
@@ -47,6 +51,38 @@ sort: array[string] Contains the names of the attributes, separated by commas, t
 - `400` Validation errors
     - [Invalid family id](https://github.com/ocariot/account/wiki/Validation-errors#invalid-id)
 
+- `401` [Unauthorized Error](https://github.com/ocariot/account/wiki/Unauthorized-Error)
+
+- `403` [Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
+
 - `404` [Not Found Error](https://github.com/ocariot/account/wiki/Not-Found-Error)
+
+- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
     
 - `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error) 
+
+### Query Strings (Optional)
+
+Query strings are used as follows: there must be a question mark following the URL and providing the parameters for the desired operations. There are four possible operations: filtering, paging, limiting, and sorting.
+
+* Filtering
+
+   > https://localhost:3001/v1/families/5a62be07de34500146d9c544/children?username=*BR*
+
+* Pagination
+
+   > https://localhost:3001/v1/families/5a62be07de34500146d9c544/children?page=1
+
+* Limitation
+
+   > https://localhost:3001/v1/families/5a62be07de34500146d9c544/children?limit=100
+
+* Sorting
+
+   > https://localhost:3001/v1/families/5a62be07de34500146d9c544/children?sort=username,age
+
+All parameters can also be used together concatenated by the `&` character as follows:
+
+> https://localhost:3001/v1/families/5a62be07de34500146d9c544/children?username=*BR*&sort=username,age&page=1&limit=100
+
+For more details about using Query Strings click [here](https://github.com/ocariot/account/wiki/Query-strings).

@@ -1,14 +1,14 @@
 ### Description
 
-Returns a list with health professionals. The query supports Paging and Sorting. Only Admin user can list information from all health professionals.
+Returns a list with health professionals. 
 
-### Parameters
+Permissions:
 
-```
-page: integer The page number.
-limit: integer The number of items to return.
-sort: array[string] Contains the names of the attributes, separated by commas, that will be used to sort the result of the query. For ascending sort, use the '+' character before the attribute name. For descending sort, use the '-' character before the attribute name. By default, the order is ascending, so the '+' symbol is optional, just enter the attribute.
-```
+* Only Admin user can list information from all health professionals.
+
+### Scope
+
+> healthprofessionals:readAll
 
 ### URL
 
@@ -16,7 +16,7 @@ sort: array[string] Contains the names of the attributes, separated by commas, t
 
 ### Curl example
 
-> curl -X GET "https://localhost:3001/v1/healthprofessionals?page=1&limit=20" -H "accept: application/json" -H "Authorization: Bearer YOUR_ACCESS_TOKEN"
+> curl -X GET "https://localhost:3001/v1/healthprofessionals" -H "accept: application/json" -H "Authorization: Bearer YOUR_ACCESS_TOKEN"
 
 ### Response body
 
@@ -46,5 +46,37 @@ sort: array[string] Contains the names of the attributes, separated by commas, t
       }
     ]
     ```
+
+- `401` [Unauthorized Error](https://github.com/ocariot/account/wiki/Unauthorized-Error)
+
+- `403` [Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
+
+- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
     
 - `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error)
+
+### Query Strings (Optional)
+
+Query strings are used as follows: there must be a question mark following the URL and providing the parameters for the desired operations. There are four possible operations: filtering, paging, limiting, and sorting.
+
+* Filtering
+
+   > https://localhost:3001/v1/healthprofessionals?username=*BR*
+
+* Pagination
+
+   > https://localhost:3001/v1/healthprofessionals?page=1
+
+* Limitation
+
+   > https://localhost:3001/v1/healthprofessionals?limit=10
+
+* Sorting
+
+   > https://localhost:3001/v1/healthprofessionals?sort=username
+
+All parameters can also be used together concatenated by the `&` character as follows:
+
+> https://localhost:3001/v1/healthprofessionals?username=*BR*&sort=username&page=1&limit=10
+
+For more details about using Query Strings click [here](https://github.com/ocariot/account/wiki/Query-strings).

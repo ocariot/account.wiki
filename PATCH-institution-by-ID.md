@@ -1,16 +1,25 @@
 ### Description
 
-Updates a institution data. Admin user can update data from any institution. Educator and Health Professional users can update data only from the institution to which they belong (guaranteed by the API Gateway).
+Updates a institution data. 
+
+Permissions:
+
+* Admin user can update data from any institution.
+* **Educator and Health Professional users can update data only from the institution to which they belong.**
+
+### Scope
+
+> institutions:update
+
+### URL
+
+> PATCH https://localhost:3001/v1/institutions/{institution_id}
 
 ### Parameters
 
 ```
 institution_id: string (A 24-byte hex ID)
 ```
-
-### URL
-
-> PATCH https://localhost:3001/v1/institutions/{institution_id}
 
 ### Request body
 
@@ -67,8 +76,14 @@ institution_id: string (A 24-byte hex ID)
         }
         ```
 
+- `401` [Unauthorized Error](https://github.com/ocariot/account/wiki/Unauthorized-Error)
+
+- `403` [Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
+
 - `404` [Not Found Error](https://github.com/ocariot/account/wiki/Not-Found-Error)
 
 - `409` [Conflict Error](https://github.com/ocariot/account/wiki/Conflict-Error)
+
+- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
     
-- `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error)   
+- `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error)

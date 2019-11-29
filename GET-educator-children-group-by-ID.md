@@ -1,6 +1,18 @@
 ### Description
 
-Recover an unique children group associated with an Educator by id. Only Educator users can list data from their own group of children (guaranteed by the API Gateway).
+Recover an unique children group associated with an Educator by id. 
+
+Permissions:
+
+* **Only Educator users can list data from their own group of children.**
+
+### Scope
+
+> childrengroups:read
+
+### URL
+
+> GET https://localhost:3001/v1/educators/{educator_id}/children/groups/{group_id}
 
 ### Parameters
 
@@ -8,10 +20,6 @@ Recover an unique children group associated with an Educator by id. Only Educato
 educator_id: string (A 24-byte hex ID)
 group_id: string (A 24-byte hex ID)
 ```
-
-### URL
-
-> GET https://localhost:3001/v1/educators/{educator_id}/children/groups/{group_id}
 
 ### Curl example
 
@@ -48,6 +56,12 @@ group_id: string (A 24-byte hex ID)
     - [Invalid educator id](https://github.com/ocariot/account/wiki/Validation-errors#invalid-id)
     - [Invalid children group id](https://github.com/ocariot/account/wiki/Validation-errors#invalid-id)
 
+- `401` [Unauthorized Error](https://github.com/ocariot/account/wiki/Unauthorized-Error)
+
+- `403` [Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
+
 - `404` [Not Found Error](https://github.com/ocariot/account/wiki/Not-Found-Error)
+
+- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
     
 - `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error) 

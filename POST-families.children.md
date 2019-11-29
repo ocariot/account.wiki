@@ -1,6 +1,18 @@
 ### Description
 
-Associates a child with a family by id. Only Admin user can do this.
+Associates a child with a family by id. 
+
+Permissions:
+
+* Only Admin user can do this.
+
+### Scope
+
+> families:create
+
+### URL
+
+> POST https://localhost:3001/v1/families/{family_id}/children/{child_id}
 
 ### Parameters
 
@@ -8,10 +20,6 @@ Associates a child with a family by id. Only Admin user can do this.
 family_id: string (A 24-byte hex ID)
 child_id: string (A 24-byte hex ID)
 ```
-
-### URL
-
-> POST https://localhost:3001/v1/families/{family_id}/children/{child_id}
 
 ### Curl example
 
@@ -57,6 +65,12 @@ child_id: string (A 24-byte hex ID)
         }
         ```
 
+- `401` [Unauthorized Error](https://github.com/ocariot/account/wiki/Unauthorized-Error)
+
+- `403` [Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
+
 - `404` [Not Found Error](https://github.com/ocariot/account/wiki/Not-Found-Error)
     
+- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
+
 - `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error) 

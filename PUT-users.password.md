@@ -1,14 +1,24 @@
 ### Description
 
-This route makes it possible to update the users password. Admin, Family, Educator and Health Professional users can update their own password only (guaranteed by the API Gateway). Application and Child users cannot have their password updated via this route, their password can only be reset through this [route](https://github.com/ocariot/account/wiki/POST-users.reset_password).
+This route makes it possible to update the users password. 
 
-### Parameters
+Permissions:
 
-> user_id: string (A 24-byte hex ID)
+* Admin, Family, Educator and Health Professional users can update **their own password only**. 
+
+* Application and Child users cannot have their password updated via this route, their password can only be reset through this [route](https://github.com/ocariot/account/wiki/POST-users.reset_password).
+
+### Scope
+
+> educators:update, families:update, healthprofessionals:update
 
 ### URL
 
 > PUT https://localhost:3001/v1/users/{user_id}/password
+
+### Parameters
+
+> user_id: string (A 24-byte hex ID)
 
 ### Request body
 
@@ -71,6 +81,10 @@ This route makes it possible to update the users password. Admin, Family, Educat
         }
         ```
 
-- `404` [Not Found Error](https://github.com/ocariot/account/wiki/Not-Found-Error)
+- `401` [Unauthorized Error](https://github.com/ocariot/account/wiki/Unauthorized-Error)
+
+- `403` [Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
+
+- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
     
 - `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error)    

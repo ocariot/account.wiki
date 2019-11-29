@@ -1,14 +1,22 @@
 ### Description
 
-Creates a new password for the user. Only the administrator can do this for any user.
+Creates a new password for the user. 
 
-### Parameters
+Permissions:
 
-> user_id: string (A 24-byte hex ID)
+* Only the administrator can do this for any user.
+
+### Scope
+
+> users:resetPassword
 
 ### URL
 
 > POST https://localhost:3001/v1/users/{user_id}/reset-password
+
+### Parameters
+
+> user_id: string (A 24-byte hex ID)
 
 ### Request body
 
@@ -69,6 +77,12 @@ Creates a new password for the user. Only the administrator can do this for any 
         }
         ```
 
+- `401` [Unauthorized Error](https://github.com/ocariot/account/wiki/Unauthorized-Error)
+
+- `403` [Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
+
 - `404` [Not Found Error](https://github.com/ocariot/account/wiki/Not-Found-Error)
+
+- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
     
 - `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error)    

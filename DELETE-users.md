@@ -1,13 +1,22 @@
 ### Description
 
-This route makes it possible to exclude users from the platform. Only Admin user can delete any user except himself (this last detail is guaranteed by the API Gateway).
+This route makes it possible to exclude users from the platform.
+
+Permissions:
+
+* Only Admin user can delete any user **except himself**.
+
+### Scope
+
+> users:delete
+
+### URL
+
+> DELETE https://localhost:3001/v1/users/{user_id}
 
 ### Parameters
 
 > user_id: string (A 24-byte hex ID)
-
-### URL
-> DELETE https://localhost:3001/v1/users/{user_id}
 
 ### Curl example
 
@@ -19,5 +28,11 @@ This route makes it possible to exclude users from the platform. Only Admin user
 
 - `400` Validation errors
     - [Invalid user id](https://github.com/ocariot/account/wiki/Validation-errors#invalid-id)
+
+- `401` [Unauthorized Error](https://github.com/ocariot/account/wiki/Unauthorized-Error)
+
+- `403` [Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
+
+- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
     
-- `500`[Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error)
+- `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error)

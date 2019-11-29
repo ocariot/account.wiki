@@ -1,16 +1,25 @@
 ### Description
 
-Returns a unique child by id. Admin, Educator, and Health Professional users can list any child's information. Child user can list only their own information, and Family user can only list information of their own children (the last two rules are guaranteed by the API gateway).
+Returns an unique child by id. 
+
+Permissions:
+
+* Admin, Educator, and Health Professional users can list any child's information. 
+* **Child user can list only their own information, and Family user can only list information of their own children.**
+
+### Scope
+
+> children:read
+
+### URL
+
+> GET https://localhost:3001/v1/children/{child_id}
 
 ### Parameters
 
 ```
 child_id: string (A 24-byte hex ID)
 ```
-
-### URL
-
-> GET https://localhost:3001/v1/children/{child_id}
 
 ### Curl example
 
@@ -32,6 +41,12 @@ child_id: string (A 24-byte hex ID)
 - `400` Validation errors
     - [Invalid child_id](https://github.com/ocariot/account/wiki/Validation-errors#invalid-id)
 
+- `401` [Unauthorized Error](https://github.com/ocariot/account/wiki/Unauthorized-Error)
+
+- `403` [Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
+
 - `404` [Not Found Error](https://github.com/ocariot/account/wiki/Not-Found-Error)
+
+- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
     
 - `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error) 

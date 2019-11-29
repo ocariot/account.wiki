@@ -1,6 +1,14 @@
 ### Description
 
-Register a new family. Only Admin users can do this.
+Register a new family. 
+
+Permissions:
+
+* Only Admin users can do this.
+
+### Scope
+
+> families:create
 
 ### URL
 
@@ -113,6 +121,12 @@ Register a new family. Only Admin users can do this.
         }
         ```
 
+- `401` [Unauthorized Error](https://github.com/ocariot/account/wiki/Unauthorized-Error)
+
+- `403` [Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
+
 - `409` [Conflict Error](https://github.com/ocariot/account/wiki/Conflict-Error)
     
+- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
+
 - `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error) 

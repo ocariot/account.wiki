@@ -1,16 +1,26 @@
 ### Description
 
-Updates a health professional data. Admin user can update information from any Health Professional. Health professionals users can update only their own information (guaranteed by API Gateway).
+Updates a health professional data. 
+
+Permissions:
+
+* Admin user can update information from any Health Professional. 
+
+* **Health professionals users can update only their own information.**
+
+### Scope
+
+> healthprofessionals:update
+
+### URL
+
+> PATCH https://localhost:3001/v1/healthprofessionals/{healthprofessional_id}
 
 ### Parameters
 
 ```
 healthprofessional_id: string (A 24-byte hex ID)
 ```
-
-### URL
-
-> PATCH https://localhost:3001/v1/healthprofessionals/{healthprofessional_id}
 
 ### Request body
 
@@ -83,8 +93,14 @@ healthprofessional_id: string (A 24-byte hex ID)
         
     - [There is an attempt to update the password](https://github.com/ocariot/account/wiki/Validation-errors#attempting-to-update-password-on-wrong-route)
 
+- `401` [Unauthorized Error](https://github.com/ocariot/account/wiki/Unauthorized-Error)
+
+- `403` [Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
+
 - `404` [Not Found Error](https://github.com/ocariot/account/wiki/Not-Found-Error)
 
 - `409` [Conflict Error](https://github.com/ocariot/account/wiki/Conflict-Error)
     
+- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
+
 - `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error)

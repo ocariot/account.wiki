@@ -1,16 +1,25 @@
 ### Description
 
-Returns a unique institution by id. Admin, Educator, Health Professional, and Application users can list information from any institution. On the other hand, Child and Family users can only list information from the institution to which they belong (guaranteed by the API Gateway).
+Returns an unique institution by id.
+
+Permissions:
+
+* Admin, Educator, Health Professional, and Application users can list information from any institution. 
+* On the other hand, **Child and Family users can only list information from the institution to which they belong**.
+
+### Scope
+
+> institutions:read
+
+### URL
+
+> GET https://localhost:3001/v1/institutions/{institution_id}
 
 ### Parameters
 
 ```
 institution_id: string (A 24-byte hex ID)
 ```
-
-### URL
-
-> GET https://localhost:3001/v1/institutions/{institution_id}
 
 ### Curl example
 
@@ -33,6 +42,12 @@ institution_id: string (A 24-byte hex ID)
 - `400` Validation errors
     - [Invalid institution_id](https://github.com/ocariot/account/wiki/Validation-errors#invalid-id)
 
+- `401` [Unauthorized Error](https://github.com/ocariot/account/wiki/Unauthorized-Error)
+
+- `403` [Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
+
 - `404` [Not Found Error](https://github.com/ocariot/account/wiki/Not-Found-Error)
+
+- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
     
 - `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error) 
