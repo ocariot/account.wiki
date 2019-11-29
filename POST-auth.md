@@ -10,7 +10,7 @@ The token payload will include the following information [(RFC-7519)](https://to
 | iss | Issuer, defines the issuer of the token. |
 | exp | Expiration, timestamp in seconds of when the token will expire. |
 | iat | Issued at, timestamp in seconds from when the token was created. |
-| escope | Specifies the access scopes that the generated token has. |
+| scope | Specifies the access scopes that the generated token has. |
 
 Example of values that can make up the payload:
 
