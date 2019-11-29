@@ -33,10 +33,4 @@ group_id: string (A 24-byte hex ID)
     - [Invalid health professional id](https://github.com/ocariot/account/wiki/Validation-errors#invalid-id)
     - [Invalid children group id](https://github.com/ocariot/account/wiki/Validation-errors#invalid-id)
 
-- `401` [Unauthorized Error](https://github.com/ocariot/account/wiki/Unauthorized-Error)
-
-- `403` [Permission Error](https://github.com/ocariot/account/wiki/Permission-Error)
-
-- `429` [Too Many Requests Error](https://github.com/ocariot/account/wiki/Too-Many-Requests-Error)
-
 - `500` [Internal Server Error](https://github.com/ocariot/account/wiki/Internal-Server-Error) 
