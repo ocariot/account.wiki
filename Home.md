@@ -10,7 +10,7 @@ Visit [auth](https://github.com/ocariot/account/wiki/POST-Auth) to understand a 
 
 ### User scopes
 
-The scopes of each user are detailed [here](https://github.com/ocariot/account/wiki/Users-available-on-the-platform)
+The scopes of each user are detailed [here](https://github.com/ocariot/account/wiki/Users-available-on-the-platform).
 
 Most of the routes have some permission details that were implemented through authorization policies in the [API Gateway](https://github.com/ocariot/api-gateway/wiki), these details are explained (and highlighted in bold) in 'description' section of each route.
 
