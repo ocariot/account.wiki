@@ -22,7 +22,7 @@ institution_id: string (A 24-byte hex ID)
 
 ### Curl example
 
-> curl -X DELETE "https://localhost:3001/v1/institutions/5a62be07de34500146d9c544" -H "accept: */*" -H "Authorization: Bearer YOUR_ACCESS_TOKEN"
+> curl -X DELETE "https://localhost:3001/v1/institutions/5a62be07de34500146d9c544" -H "accept: */*"
 
 ### Response body
 

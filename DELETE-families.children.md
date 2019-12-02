@@ -23,7 +23,7 @@ child_id: string (A 24-byte hex ID)
 
 ### Curl example
 
-> curl -X DELETE "https://localhost:3001/v1/families/5db202c1bbaa611e0b1d5e53/children/5db1f8f0bbaa611e0b1d5e52" -H "accept: */*" -H "Authorization: Bearer YOUR_ACCESS_TOKEN"
+> curl -X DELETE "https://localhost:3001/v1/families/5db202c1bbaa611e0b1d5e53/children/5db1f8f0bbaa611e0b1d5e52" -H "accept: */*"
 
 ### Response body
 

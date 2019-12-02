@@ -31,7 +31,7 @@ Permissions:
 
 ### Curl example
 
-> curl -X PUT "https://localhost:3001/v1/users/5a62be07de34500146d9c544/password" -H "accept: */*" -H "Authorization: Bearer YOUR_ACCESS_TOKEN" -H "Content-Type: application/json" -d "{\"old_password\":\"old_password_here\",\"new_password\":\"new_password_here\"}"
+> curl -X PUT "https://localhost:3001/v1/users/5a62be07de34500146d9c544/password" -H "accept: */*" -H "Content-Type: application/json" -d "{\"old_password\":\"old_password_here\",\"new_password\":\"new_password_here\"}"
 
 ### Response body
 

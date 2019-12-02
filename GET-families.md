@@ -16,7 +16,7 @@ Permissions:
 
 ### Curl example
 
-> curl -X GET "https://localhost:3001/v1/families" -H "accept: application/json" -H "Authorization: Bearer YOUR_ACCESS_TOKEN"
+> curl -X GET "https://localhost:3001/v1/families" -H "accept: application/json"
 
 ### Response body
 

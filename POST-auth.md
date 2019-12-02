@@ -31,7 +31,7 @@ Example of values that can make up the payload:
 
 ### Curl example
 
-> curl -X POST "https://localhost:3001/v1/auth" -H "accept: application/json" -H "Content-Type: application/json" -d "{\"username\":\"your_user\",\"password\":\"your_password\"}"
+> curl -X POST "https://localhost:3001/v1/auth" -H "accept: application/json" -H "Content-Type: application/json" -d "{\"username\":\"your_username\",\"password\":\"your_password\"}"
 
 ### Request body
 

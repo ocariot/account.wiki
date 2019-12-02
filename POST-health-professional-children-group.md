@@ -33,7 +33,7 @@ healthprofessional_id: string (A 24-byte hex ID)
 
 ### Curl example
 
-> curl -X POST "https://localhost:3001/v1/healthprofessionals/5a62be07de34500146d9c544/children/groups" -H "accept: application/json" -H "Authorization: Bearer YOUR_ACCESS_TOKEN" -H "Content-Type: application/json" -d "{\"name\":\"Group One\",\"children\":[\"5db1f8f0bbaa611e0b1d5e52\",\"5db1da62bbaa611e0b1d5e50\"],\"school_class\":\"4th Grade\"}"
+> curl -X POST "https://localhost:3001/v1/healthprofessionals/5a62be07de34500146d9c544/children/groups" -H "accept: application/json" -H "Content-Type: application/json" -d "{\"name\":\"Group One\",\"children\":[\"5db1f8f0bbaa611e0b1d5e52\",\"5db1da62bbaa611e0b1d5e50\"],\"school_class\":\"4th Grade\"}"
 
 ### Response body
 

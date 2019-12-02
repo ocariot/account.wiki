@@ -28,7 +28,7 @@ Permissions:
 
 ### Curl example
 
-> curl -X POST "https://localhost:3001/v1/institutions" -H "accept: application/json" -H "Authorization: Bearer YOUR_ACCESS_TOKEN" -H "Content-Type: application/json" -d "{\"type\":\"Institute of Scientific Research\",\"name\":\"NUTES/UEPB\",\"address\":\"Av. Juvêncio Arruda, S/N - Universitário, Campina Grande - PB, 58429-600\",\"latitude\":\"-7.2100766\",\"longitude\":\"-35.9175756\"}"
+> curl -X POST "https://localhost:3001/v1/institutions" -H "accept: application/json" -H "Content-Type: application/json" -d "{\"type\":\"Institute of Scientific Research\",\"name\":\"NUTES/UEPB\",\"address\":\"Av. Juvêncio Arruda, S/N - Universitário, Campina Grande - PB, 58429-600\",\"latitude\":\"-7.2100766\",\"longitude\":\"-35.9175756\"}"
 
 ### Response body
 

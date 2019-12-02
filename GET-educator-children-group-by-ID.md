@@ -23,7 +23,7 @@ group_id: string (A 24-byte hex ID)
 
 ### Curl example
 
-> curl -X GET "https://localhost:3001/v1/educators/5a62be07de34500146d9c544/children/groups/5a62be07d6f33400146c9b61" -H "accept: application/json" -H "Authorization: Bearer YOUR_ACCESS_TOKEN"
+> curl -X GET "https://localhost:3001/v1/educators/5a62be07de34500146d9c544/children/groups/5a62be07d6f33400146c9b61" -H "accept: application/json"
 
 ### Response body
 

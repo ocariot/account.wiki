@@ -28,7 +28,7 @@ Permissions:
 
 ### Curl example
 
-> curl -X POST "https://localhost:3001/v1/users/5a62be07de34500146d9c544/reset-password" -H "accept: */*" -H "Authorization: Bearer YOUR_ACCESS_TOKEN" -H "Content-Type: application/json" -d "{\"new_password\":\"new_password_here\"}"
+> curl -X POST "https://localhost:3001/v1/users/5a62be07de34500146d9c544/reset-password" -H "accept: */*" -H "Content-Type: application/json" -d "{\"new_password\":\"new_password_here\"}"
 
 ### Response body
 

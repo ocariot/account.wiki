@@ -23,7 +23,7 @@ institution_id: string (A 24-byte hex ID)
 
 ### Curl example
 
-> curl -X GET "https://localhost:3001/v1/institutions/5a62be07de34500146d9c544" -H "accept: application/json" -H "Authorization: Bearer YOUR_ACCESS_TOKEN"
+> curl -X GET "https://localhost:3001/v1/institutions/5a62be07de34500146d9c544" -H "accept: application/json"
 
 ### Response body
 

@@ -26,7 +26,7 @@ Permissions:
 
 ### Curl example
 
-> curl -X POST "https://localhost:3001/v1/healthprofessionals" -H "accept: application/json" -H "Authorization: Bearer YOUR_ACCESS_TOKEN" -H "Content-Type: application/json" -d "{\"username\":\"healthprofessional01\",\"password\":\"mys3cr3tp4ss\",\"institution_id\":\"5a62be07de34500146d9c624\"}"
+> curl -X POST "https://localhost:3001/v1/healthprofessionals" -H "accept: application/json" -H "Content-Type: application/json" -d "{\"username\":\"healthprofessional01\",\"password\":\"mys3cr3tp4ss\",\"institution_id\":\"5a62be07de34500146d9c624\"}"
 
 ### Response body
 
