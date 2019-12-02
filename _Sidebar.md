@@ -1,5 +1,9 @@
 ### [Home](https://github.com/ocariot/account/wiki)
 
+### Account users
+
+* [Available users](https://github.com/ocariot/account/wiki/Users-available-on-the-platform)
+
 ### Integration endpoints
 
 ### auth
