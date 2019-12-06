@@ -41,7 +41,10 @@ Query strings are used as follows: there must be a question mark following the U
 
 * Filtering
 
-   > https://localhost:3001/v1/children?username=*BR*
+   > https://localhost:3001/v1/children?username=BR* (string at the beginning of username)
+   > https://localhost:3001/v1/children?username=*BR (string at end of username)
+   > https://localhost:3001/v1/children?username=*BR* (string in the middle of username)
+   > https://localhost:3001/v1/children?username=BR001 (exactly the same string in the username)
 
 * Pagination
 
