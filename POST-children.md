@@ -89,12 +89,46 @@ Permissions:
         }
         ```
         
-    - Invalid age
+    - Invalid age (number)
         ```json
         {
           "code": 400,
           "message": "One or more request fields are invalid...",
-          "description": "Provided age is not a valid number!" || "Age cannot be less than or equal to zero!"
+          "description": "Age cannot be less than or equal to zero!"
+        }
+        ```
+
+    - Invalid date format (age or age_calc_date)
+        ```json
+        {
+          "code": 400,
+          "message": "Date: {date_parameter}, is not in valid ISO 8601 format.",
+          "description": "Date must be in the format: yyyy-MM-dd"
+        }
+        ```
+
+    - Invalid year (age or age_calc_date)
+        ```json
+        {
+          "code": 400,
+          "message": "Date {date_parameter} has year not allowed. The year must be greater than 1678 and less than 2261."
+        }
+        ```
+
+    - Invalid day (age or age_calc_date)
+        ```json
+        {
+          "code": 400,
+          "message": "Date: {date_parameter}, is not in valid ISO 8601 format."
+        }
+        ```
+
+    - The date received is newer than the current system date (age or age_calc_date)
+        ```json
+        {
+          "code": 400,
+          "message": "Datetime: {date_parameter}, cannot be used!",
+          "description": "The 'age' and 'age_calc_date' fields can only receive past or present dates."
         }
         ```
 
