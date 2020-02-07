@@ -13,7 +13,16 @@ There are six user types defined in the context of OCARIoT, they are: Admin, App
 | healthprofessionals | healthprofessionals:create, healthprofessionals:read, healthprofessionals:readAll, healthprofessionals:update, healthprofessionals:delete |
 | applications        | applications:create, applications:read, applications:readAll, applications:update, applications:delete |
 | institutions        | institutions:create, institutions:read, institutions:readAll, institutions:update, institutions:delete |
-| questionnaires      | questionnaires:read |
+| socioquest          | socioquest:read |
+| healthquest         | healthquest:read |
+| parentphyquest      | parentphyquest:read |
+| childrenphyquest    | childrenphyquest:read |
+| habitsquest         | habitsquest:read |
+| foodhabitsquest    | foodhabitsquest:read |
+| foodhabitsquest    | foodhabitsquest:read |
+| foodhabitsquest    | foodhabitsquest:read |
+| foodhabitsquest    | foodhabitsquest:read |
+
 | foodrecord          | foodrecord:read |
 | physicalactivities  | physicalactivities:read |
 | sleep               | sleep:read |
