@@ -86,7 +86,7 @@ There are six user types defined in the context of OCARIoT, they are: Admin, App
 | perceptionquest     | perceptionquest:create, perceptionquest:read, perceptionquest:update |
 | foodtracking        | foodtracking:create, foodtracking:read, foodtracking:update, foodtracking:delete |
 | missions            | missions:create, missions:read, missions:update |
-| gamificationprofile | gamificationprofile:create gamificationprofile:read |
+| gamificationprofile | gamificationprofile:create gamificationprofile:read gamificationprofile:update |
 | external            | external:sync |
 | notifications       | notifications:create |
 
@@ -110,7 +110,7 @@ There are six user types defined in the context of OCARIoT, they are: Admin, App
 | perceptionquest     | perceptionquest:create, perceptionquest:read, perceptionquest:update |
 | foodtracking        | foodtracking:create, foodtracking:read, foodtracking:update, foodtracking:delete |
 | missions            | missions:create missions:read missions:update |
-| gamificationprofile | gamificationprofile:create gamificationprofile:read |
+| gamificationprofile | gamificationprofile:create gamificationprofile:read gamificationprofile:update |
 | external            | external:sync |
 | notifications       | notifications:create |
 
