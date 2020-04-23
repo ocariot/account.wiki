@@ -27,7 +27,7 @@ There are six user types defined in the context of OCARIoT, they are: Admin, App
 | environment         | environment:read |
 | missions            | missions:read |
 | gamificationprofile | gamificationprofile:read |
-| notifications       | notifications:create |
+| notifications       | notifications:create, notifications:read, notifications:delete |
 
 ## Application
 
@@ -66,7 +66,7 @@ There are six user types defined in the context of OCARIoT, they are: Admin, App
 | missions            | missions:read |
 | gamificationprofile | gamificationprofile:read, gamificationprofile:update |
 | external            | external:sync |
-| notifications       | notifications:create |
+| notifications       | notifications:create, notifications:read, notifications:delete |
 
 ## Educator
 
@@ -88,7 +88,7 @@ There are six user types defined in the context of OCARIoT, they are: Admin, App
 | missions            | missions:create, missions:read, missions:update, missions:delete |
 | gamificationprofile | gamificationprofile:create gamificationprofile:read gamificationprofile:update |
 | external            | external:sync |
-| notifications       | notifications:create |
+| notifications       | notifications:create, notifications:read, notifications:delete |
 
 ## Family
 
@@ -112,7 +112,7 @@ There are six user types defined in the context of OCARIoT, they are: Admin, App
 | missions            | missions:create missions:read missions:update |
 | gamificationprofile | gamificationprofile:create gamificationprofile:read gamificationprofile:update |
 | external            | external:sync |
-| notifications       | notifications:create |
+| notifications       | notifications:create, notifications:read, notifications:delete |
 
 ## Health Professional
 
@@ -137,4 +137,4 @@ There are six user types defined in the context of OCARIoT, they are: Admin, App
 | missions            | missions:read |
 | gamificationprofile | gamificationprofile:read |
 | external            | external:sync |
-| notifications       | notifications:create |
+| notifications       | notifications:create, notifications:read, notifications:delete |
